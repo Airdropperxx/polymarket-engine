@@ -510,7 +510,7 @@ td.mono{font-family:var(--mono);font-size:11px} td.pos{color:var(--green);font-f
 
 <script id="engine-data" type="application/json">
 {
-  "timestamp": "2026-12-05T00:33:01.864109+00:00Z",
+  "timestamp": "2026-12-05T08:43:50.995408+00:00Z",
   "balance": -1.5611340000000056,
   "daily_pnl": 0.0,
   "open_positions": 0,
@@ -548,14 +548,14 @@ td.mono{font-family:var(--mono);font-size:11px} td.pos{color:var(--green);font-f
   "wins_24h": 0,
   "losses_24h": 0,
   "trades_executed": 142,
-  "trades_rejected": 5214,
+  "trades_rejected": 5215,
   "scan_log_executed": 172,
-  "total_opportunities": 5386,
+  "total_opportunities": 5387,
   "scan_by_strategy": {
     "s10_near_resolution": {
-      "total": 2586,
+      "total": 2587,
       "executed": 54,
-      "rejected": 2532
+      "rejected": 2533
     },
     "s1_negrisk_arb": {
       "total": 2800,
@@ -4504,36 +4504,6 @@ td.mono{font-family:var(--mono);font-size:11px} td.pos{color:var(--green);font-f
   ],
   "lessons_updated": "2026-03-25T09:53:04.241Z",
   "scan_log": [
-    {
-      "ts": "2026-07-30T23:31:29.997070+00:00",
-      "strategy": "s10_near_resolution",
-      "market_id": "3196602",
-      "question": "Will the highest temperature in Shanghai be 38°C on July 31?",
-      "action": "BUY_NO",
-      "score": 0.7084,
-      "edge": 0.0049,
-      "win_probability": 0.993,
-      "buy_price": 0.995,
-      "ev": -0.0021,
-      "kelly_frac": 0.0,
-      "ttl_sec": 44911,
-      "executed": false,
-      "reason_skipped": "daily_loss_limit",
-      "trade_id": "",
-      "budget_usdc": 1.0,
-      "shares": 1,
-      "actual_cost": 0.995,
-      "unused_cash": 0.005,
-      "category": "other",
-      "volume_24h": 9212.72,
-      "spread": 0.004,
-      "fee": 5.5e-05,
-      "minutes_left": 748,
-      "days_left": 0.52,
-      "num_legs": 1,
-      "total_ask": 0,
-      "observer_flagged": false
-    },
     {
       "ts": "2026-07-30T23:31:30.111370+00:00",
       "strategy": "s10_near_resolution",
@@ -19503,10 +19473,40 @@ td.mono{font-family:var(--mono);font-size:11px} td.pos{color:var(--green);font-f
       "num_legs": 1,
       "total_ask": 0,
       "observer_flagged": false
+    },
+    {
+      "ts": "2026-12-05T08:43:50.858581+00:00",
+      "strategy": "s10_near_resolution",
+      "market_id": "7505527",
+      "question": "Will the price of Bitcoin be above $60,000 on December 8?",
+      "action": "BUY_NO",
+      "score": 0.5699,
+      "edge": 0.002,
+      "win_probability": 0.9825,
+      "buy_price": 0.998,
+      "ev": -0.0155,
+      "kelly_frac": 0.0,
+      "ttl_sec": 288970,
+      "executed": false,
+      "reason_skipped": "daily_loss_limit",
+      "trade_id": "",
+      "budget_usdc": 1.0,
+      "shares": 1,
+      "actual_cost": 0.998,
+      "unused_cash": 0.002,
+      "category": "crypto",
+      "volume_24h": 1382.6,
+      "spread": 0.031,
+      "fee": 9e-06,
+      "minutes_left": 4816,
+      "days_left": 3.34,
+      "num_legs": 1,
+      "total_ask": 0,
+      "observer_flagged": false
     }
   ],
   "enriched_opps": {
-    "enriched_at": "2026-12-04T19:03:17.202064+00:00",
+    "enriched_at": "2026-12-05T01:47:30.265164+00:00",
     "opportunities": [],
     "message": "No recent strategy opportunities to enrich"
   }
