@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T03:41:32.239100+00:00Z",
+  "timestamp": "2026-12-07T14:35:48.408938+00:00Z",
   "balance": -1.5611340000000056,
   "daily_pnl": 0.0,
   "open_positions": 0,
@@ -18995,7 +18995,7 @@
     }
   ],
   "enriched_opps": {
-    "enriched_at": "2026-12-07T00:13:31.299210+00:00",
+    "enriched_at": "2026-12-07T08:25:59.591793+00:00",
     "opportunities": [],
     "message": "No recent strategy opportunities to enrich"
   }
