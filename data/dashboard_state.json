@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T01:22:19.475086+00:00Z",
+  "timestamp": "2026-12-09T13:10:52.701118+00:00Z",
   "balance": -1.5611340000000056,
   "daily_pnl": 0.0,
   "open_positions": 0,
@@ -37,14 +37,14 @@
   "wins_24h": 0,
   "losses_24h": 0,
   "trades_executed": 142,
-  "trades_rejected": 5220,
+  "trades_rejected": 5221,
   "scan_log_executed": 172,
-  "total_opportunities": 5392,
+  "total_opportunities": 5393,
   "scan_by_strategy": {
     "s10_near_resolution": {
-      "total": 2592,
+      "total": 2593,
       "executed": 54,
-      "rejected": 2538
+      "rejected": 2539
     },
     "s1_negrisk_arb": {
       "total": 2800,
@@ -3993,36 +3993,6 @@
   ],
   "lessons_updated": "2026-03-25T09:53:04.241Z",
   "scan_log": [
-    {
-      "ts": "2026-07-31T18:51:24.166036+00:00",
-      "strategy": "s10_near_resolution",
-      "market_id": "3091710",
-      "question": "Will S&P 500 (SPY) hit (LOW) $725 Week of July 27 2026?",
-      "action": "BUY_NO",
-      "score": 0.6736,
-      "edge": 0.0098,
-      "win_probability": 0.98,
-      "buy_price": 0.99,
-      "ev": -0.0103,
-      "kelly_frac": 0.0,
-      "ttl_sec": 4117,
-      "executed": false,
-      "reason_skipped": "daily_loss_limit",
-      "trade_id": "",
-      "budget_usdc": 1.0,
-      "shares": 1,
-      "actual_cost": 0.99,
-      "unused_cash": 0.01,
-      "category": "other",
-      "volume_24h": 1225.23,
-      "spread": 0.03,
-      "fee": 0.000218,
-      "minutes_left": 68,
-      "days_left": 0.05,
-      "num_legs": 1,
-      "total_ask": 0,
-      "observer_flagged": false
-    },
     {
       "ts": "2026-07-31T20:16:18.363563+00:00",
       "strategy": "s10_near_resolution",
@@ -18992,10 +18962,40 @@
       "num_legs": 1,
       "total_ask": 0,
       "observer_flagged": false
+    },
+    {
+      "ts": "2026-12-09T13:10:52.565043+00:00",
+      "strategy": "s10_near_resolution",
+      "market_id": "7457540",
+      "question": "Exact Score: Real Betis Balompié 0 - 1 Como 1907?",
+      "action": "BUY_NO",
+      "score": 0.7632,
+      "edge": 0.0452,
+      "win_probability": 0.945,
+      "buy_price": 0.95,
+      "ev": -0.0103,
+      "kelly_frac": 0.0,
+      "ttl_sec": 16448,
+      "executed": false,
+      "reason_skipped": "daily_loss_limit",
+      "trade_id": "",
+      "budget_usdc": 1.0,
+      "shares": 1,
+      "actual_cost": 0.95,
+      "unused_cash": 0.05,
+      "category": "sports",
+      "volume_24h": 1013.81,
+      "spread": 0.01,
+      "fee": 0.004823,
+      "minutes_left": 274,
+      "days_left": 0.19,
+      "num_legs": 1,
+      "total_ask": 0,
+      "observer_flagged": false
     }
   ],
   "enriched_opps": {
-    "enriched_at": "2026-12-08T20:29:07.865085+00:00",
+    "enriched_at": "2026-12-09T05:45:50.819926+00:00",
     "opportunities": [],
     "message": "No recent strategy opportunities to enrich"
   }
