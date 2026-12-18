@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T23:45:03.792881+00:00Z",
+  "timestamp": "2026-12-18T03:44:40.298862+00:00Z",
   "balance": -1.5611340000000056,
   "daily_pnl": 0.0,
   "open_positions": 0,
@@ -37,14 +37,14 @@
   "wins_24h": 0,
   "losses_24h": 0,
   "trades_executed": 142,
-  "trades_rejected": 5229,
+  "trades_rejected": 5230,
   "scan_log_executed": 172,
-  "total_opportunities": 5401,
+  "total_opportunities": 5402,
   "scan_by_strategy": {
     "s10_near_resolution": {
-      "total": 2601,
+      "total": 2602,
       "executed": 54,
-      "rejected": 2547
+      "rejected": 2548
     },
     "s1_negrisk_arb": {
       "total": 2800,
@@ -3993,36 +3993,6 @@
   ],
   "lessons_updated": "2026-03-25T09:53:04.241Z",
   "scan_log": [
-    {
-      "ts": "2026-08-01T06:13:25.602540+00:00",
-      "strategy": "s1_negrisk_arb",
-      "market_id": "0xe600541fed4f687b3ab8e9391806369fe2fa8c96903f0fed97bb725d2054c500",
-      "question": "NegRisk group: Will Elon Musk post 180-199 tweets from July 31 to August 7,...",
-      "action": "BUY_ALL_YES",
-      "score": 0.9384,
-      "edge": 0.7846,
-      "win_probability": 1.0,
-      "buy_price": 0.211,
-      "ev": 0.0,
-      "kelly_frac": 0.0,
-      "ttl_sec": 553595,
-      "executed": false,
-      "reason_skipped": "daily_loss_limit",
-      "trade_id": "",
-      "budget_usdc": 1.0,
-      "shares": 1,
-      "actual_cost": 0.211,
-      "unused_cash": 0.789,
-      "category": "other",
-      "volume_24h": 6458.6,
-      "spread": 0,
-      "fee": 0,
-      "minutes_left": 9226.6,
-      "days_left": 6.41,
-      "num_legs": 2,
-      "total_ask": 0.211,
-      "observer_flagged": false
-    },
     {
       "ts": "2026-08-01T06:13:25.732933+00:00",
       "strategy": "s10_near_resolution",
@@ -18992,10 +18962,40 @@
       "num_legs": 1,
       "total_ask": 0,
       "observer_flagged": false
+    },
+    {
+      "ts": "2026-12-18T03:44:40.179227+00:00",
+      "strategy": "s10_near_resolution",
+      "market_id": "7875480",
+      "question": "Will Bitcoin dip to $44,000 on December 17?",
+      "action": "BUY_NO",
+      "score": 0.7977,
+      "edge": 0.0836,
+      "win_probability": 0.895,
+      "buy_price": 0.9,
+      "ev": -0.0238,
+      "kelly_frac": 0.0,
+      "ttl_sec": 4520,
+      "executed": false,
+      "reason_skipped": "daily_loss_limit",
+      "trade_id": "",
+      "budget_usdc": 1.0,
+      "shares": 1,
+      "actual_cost": 0.9,
+      "unused_cash": 0.1,
+      "category": "crypto",
+      "volume_24h": 99849.81,
+      "spread": 0.01,
+      "fee": 0.016402,
+      "minutes_left": 75,
+      "days_left": 0.05,
+      "num_legs": 1,
+      "total_ask": 0,
+      "observer_flagged": false
     }
   ],
   "enriched_opps": {
-    "enriched_at": "2026-12-17T21:13:17.187546+00:00",
+    "enriched_at": "2026-12-18T00:41:41.889151+00:00",
     "opportunities": [],
     "message": "No recent strategy opportunities to enrich"
   }
