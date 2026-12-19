@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T11:25:15.536621+00:00Z",
+  "timestamp": "2026-12-19T15:59:17.632741+00:00Z",
   "balance": -1.5611340000000056,
   "daily_pnl": 0.0,
   "open_positions": 0,
@@ -37,14 +37,14 @@
   "wins_24h": 0,
   "losses_24h": 0,
   "trades_executed": 142,
-  "trades_rejected": 5232,
+  "trades_rejected": 5233,
   "scan_log_executed": 172,
-  "total_opportunities": 5404,
+  "total_opportunities": 5405,
   "scan_by_strategy": {
     "s10_near_resolution": {
-      "total": 2604,
+      "total": 2605,
       "executed": 54,
-      "rejected": 2550
+      "rejected": 2551
     },
     "s1_negrisk_arb": {
       "total": 2800,
@@ -3993,36 +3993,6 @@
   ],
   "lessons_updated": "2026-03-25T09:53:04.241Z",
   "scan_log": [
-    {
-      "ts": "2026-08-01T11:59:41.871127+00:00",
-      "strategy": "s10_near_resolution",
-      "market_id": "3220219",
-      "question": "Bitcoin Up or Down - August 1, 7AM ET",
-      "action": "BUY_YES",
-      "score": 0.8003,
-      "edge": 0.0192,
-      "win_probability": 0.975,
-      "buy_price": 0.98,
-      "ev": -0.006,
-      "kelly_frac": 0.0,
-      "ttl_sec": 19,
-      "executed": false,
-      "reason_skipped": "daily_loss_limit",
-      "trade_id": "",
-      "budget_usdc": 1.0,
-      "shares": 1,
-      "actual_cost": 0.98,
-      "unused_cash": 0.02,
-      "category": "crypto",
-      "volume_24h": 9980.1,
-      "spread": 0.01,
-      "fee": 0.000847,
-      "minutes_left": 0,
-      "days_left": 0.0,
-      "num_legs": 1,
-      "total_ask": 0,
-      "observer_flagged": false
-    },
     {
       "ts": "2026-08-01T17:04:24.441839+00:00",
       "strategy": "s10_near_resolution",
@@ -18992,10 +18962,40 @@
       "num_legs": 1,
       "total_ask": 0,
       "observer_flagged": false
+    },
+    {
+      "ts": "2026-12-19T15:59:17.527288+00:00",
+      "strategy": "s10_near_resolution",
+      "market_id": "7862636",
+      "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 405m?",
+      "action": "BUY_NO",
+      "score": 0.6551,
+      "edge": 0.0088,
+      "win_probability": 0.9775,
+      "buy_price": 0.991,
+      "ev": -0.0138,
+      "kelly_frac": 0.0,
+      "ttl_sec": 72043,
+      "executed": false,
+      "reason_skipped": "daily_loss_limit",
+      "trade_id": "",
+      "budget_usdc": 1.0,
+      "shares": 1,
+      "actual_cost": 0.991,
+      "unused_cash": 0.009,
+      "category": "other",
+      "volume_24h": 4006.24,
+      "spread": 0.027,
+      "fee": 0.000177,
+      "minutes_left": 1200,
+      "days_left": 0.83,
+      "num_legs": 1,
+      "total_ask": 0,
+      "observer_flagged": false
     }
   ],
   "enriched_opps": {
-    "enriched_at": "2026-12-19T07:56:12.891474+00:00",
+    "enriched_at": "2026-12-19T14:10:53.351019+00:00",
     "opportunities": [],
     "message": "No recent strategy opportunities to enrich"
   }
