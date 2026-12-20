@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T07:31:22.193120+00:00Z",
+  "timestamp": "2026-12-20T14:01:14.976418+00:00Z",
   "balance": -1.5611340000000056,
   "daily_pnl": 0.0,
   "open_positions": 0,
@@ -37,14 +37,14 @@
   "wins_24h": 0,
   "losses_24h": 0,
   "trades_executed": 142,
-  "trades_rejected": 5237,
+  "trades_rejected": 5238,
   "scan_log_executed": 172,
-  "total_opportunities": 5409,
+  "total_opportunities": 5410,
   "scan_by_strategy": {
     "s10_near_resolution": {
-      "total": 2609,
+      "total": 2610,
       "executed": 54,
-      "rejected": 2555
+      "rejected": 2556
     },
     "s1_negrisk_arb": {
       "total": 2800,
@@ -3993,36 +3993,6 @@
   ],
   "lessons_updated": "2026-03-25T09:53:04.241Z",
   "scan_log": [
-    {
-      "ts": "2026-08-01T23:53:12.459844+00:00",
-      "strategy": "s10_near_resolution",
-      "market_id": "3254123",
-      "question": "Will the highest temperature in Paris be 33°C on August 3?",
-      "action": "BUY_NO",
-      "score": 0.6512,
-      "edge": 0.0282,
-      "win_probability": 0.965,
-      "buy_price": 0.97,
-      "ev": -0.0071,
-      "kelly_frac": 0.0,
-      "ttl_sec": 130008,
-      "executed": false,
-      "reason_skipped": "daily_loss_limit",
-      "trade_id": "",
-      "budget_usdc": 1.0,
-      "shares": 1,
-      "actual_cost": 0.97,
-      "unused_cash": 0.03,
-      "category": "other",
-      "volume_24h": 1011.72,
-      "spread": 0.01,
-      "fee": 0.001848,
-      "minutes_left": 2166,
-      "days_left": 1.5,
-      "num_legs": 1,
-      "total_ask": 0,
-      "observer_flagged": false
-    },
     {
       "ts": "2026-08-02T05:40:13.895048+00:00",
       "strategy": "s10_near_resolution",
@@ -18992,10 +18962,40 @@
       "num_legs": 1,
       "total_ask": 0,
       "observer_flagged": false
+    },
+    {
+      "ts": "2026-12-20T14:01:14.805635+00:00",
+      "strategy": "s10_near_resolution",
+      "market_id": "7829912",
+      "question": "Will Elon Musk post 400-419 tweets from December 18 to December 25, 2026?",
+      "action": "BUY_NO",
+      "score": 0.5553,
+      "edge": 0.0435,
+      "win_probability": 0.951,
+      "buy_price": 0.952,
+      "ev": -0.0057,
+      "kelly_frac": 0.0,
+      "ttl_sec": 442726,
+      "executed": false,
+      "reason_skipped": "daily_loss_limit",
+      "trade_id": "",
+      "budget_usdc": 1.0,
+      "shares": 1,
+      "actual_cost": 0.952,
+      "unused_cash": 0.048,
+      "category": "other",
+      "volume_24h": 3336.26,
+      "spread": 0.002,
+      "fee": 0.004473,
+      "minutes_left": 7378,
+      "days_left": 5.12,
+      "num_legs": 1,
+      "total_ask": 0,
+      "observer_flagged": false
     }
   ],
   "enriched_opps": {
-    "enriched_at": "2026-12-20T06:19:55.749924+00:00",
+    "enriched_at": "2026-12-20T13:19:38.376159+00:00",
     "opportunities": [],
     "message": "No recent strategy opportunities to enrich"
   }
