@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T23:46:23.976215+00:00Z",
+  "timestamp": "2026-12-22T05:19:25.435495+00:00Z",
   "balance": -1.5611340000000056,
   "daily_pnl": 0.0,
   "open_positions": 0,
@@ -37,14 +37,14 @@
   "wins_24h": 0,
   "losses_24h": 0,
   "trades_executed": 142,
-  "trades_rejected": 5238,
+  "trades_rejected": 5239,
   "scan_log_executed": 172,
-  "total_opportunities": 5410,
+  "total_opportunities": 5411,
   "scan_by_strategy": {
     "s10_near_resolution": {
-      "total": 2610,
+      "total": 2611,
       "executed": 54,
-      "rejected": 2556
+      "rejected": 2557
     },
     "s1_negrisk_arb": {
       "total": 2800,
@@ -3993,36 +3993,6 @@
   ],
   "lessons_updated": "2026-03-25T09:53:04.241Z",
   "scan_log": [
-    {
-      "ts": "2026-08-02T05:40:13.895048+00:00",
-      "strategy": "s10_near_resolution",
-      "market_id": "3158073",
-      "question": "Will the price of Bitcoin be between $58,000 and $60,000 on August 4?",
-      "action": "BUY_NO",
-      "score": 0.6967,
-      "edge": 0.0246,
-      "win_probability": 0.973,
-      "buy_price": 0.974,
-      "ev": -0.0025,
-      "kelly_frac": 0.0,
-      "ttl_sec": 209987,
-      "executed": false,
-      "reason_skipped": "daily_loss_limit",
-      "trade_id": "",
-      "budget_usdc": 1.0,
-      "shares": 1,
-      "actual_cost": 0.974,
-      "unused_cash": 0.026,
-      "category": "crypto",
-      "volume_24h": 4227.72,
-      "spread": 0.002,
-      "fee": 0.001405,
-      "minutes_left": 3499,
-      "days_left": 2.43,
-      "num_legs": 1,
-      "total_ask": 0,
-      "observer_flagged": false
-    },
     {
       "ts": "2026-08-02T10:13:27.048068+00:00",
       "strategy": "s10_near_resolution",
@@ -18992,10 +18962,40 @@
       "num_legs": 1,
       "total_ask": 0,
       "observer_flagged": false
+    },
+    {
+      "ts": "2026-12-22T05:19:25.297067+00:00",
+      "strategy": "s10_near_resolution",
+      "market_id": "7760864",
+      "question": "Will Elon Musk post 360-379 tweets from December 15 to December 22, 2026?",
+      "action": "BUY_NO",
+      "score": 0.8111,
+      "edge": 0.0444,
+      "win_probability": 0.9475,
+      "buy_price": 0.951,
+      "ev": -0.0086,
+      "kelly_frac": 0.0,
+      "ttl_sec": 42036,
+      "executed": false,
+      "reason_skipped": "daily_loss_limit",
+      "trade_id": "",
+      "budget_usdc": 1.0,
+      "shares": 1,
+      "actual_cost": 0.951,
+      "unused_cash": 0.049,
+      "category": "other",
+      "volume_24h": 58479.59,
+      "spread": 0.007,
+      "fee": 0.004646,
+      "minutes_left": 700,
+      "days_left": 0.49,
+      "num_legs": 1,
+      "total_ask": 0,
+      "observer_flagged": false
     }
   ],
   "enriched_opps": {
-    "enriched_at": "2026-12-21T18:57:35.758995+00:00",
+    "enriched_at": "2026-12-22T01:25:16.303856+00:00",
     "opportunities": [],
     "message": "No recent strategy opportunities to enrich"
   }
