@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T19:47:20.032682+00:00Z",
+  "timestamp": "2026-12-23T00:07:59.372286+00:00Z",
   "balance": -1.5611340000000056,
   "daily_pnl": 0.0,
   "open_positions": 0,
@@ -37,14 +37,14 @@
   "wins_24h": 0,
   "losses_24h": 0,
   "trades_executed": 142,
-  "trades_rejected": 5239,
+  "trades_rejected": 5240,
   "scan_log_executed": 172,
-  "total_opportunities": 5411,
+  "total_opportunities": 5412,
   "scan_by_strategy": {
     "s10_near_resolution": {
-      "total": 2611,
+      "total": 2612,
       "executed": 54,
-      "rejected": 2557
+      "rejected": 2558
     },
     "s1_negrisk_arb": {
       "total": 2800,
@@ -3993,36 +3993,6 @@
   ],
   "lessons_updated": "2026-03-25T09:53:04.241Z",
   "scan_log": [
-    {
-      "ts": "2026-08-02T10:13:27.048068+00:00",
-      "strategy": "s10_near_resolution",
-      "market_id": "3206624",
-      "question": "Will Shea Langeliers be traded by the 2026 MLB Trade Deadline?",
-      "action": "BUY_NO",
-      "score": 0.7255,
-      "edge": 0.0611,
-      "win_probability": 0.928,
-      "buy_price": 0.93,
-      "ev": -0.0117,
-      "kelly_frac": 0.0,
-      "ttl_sec": 135934,
-      "executed": false,
-      "reason_skipped": "daily_loss_limit",
-      "trade_id": "",
-      "budget_usdc": 1.0,
-      "shares": 1,
-      "actual_cost": 0.93,
-      "unused_cash": 0.07,
-      "category": "sports",
-      "volume_24h": 7208.68,
-      "spread": 0.004,
-      "fee": 0.008868,
-      "minutes_left": 2265,
-      "days_left": 1.57,
-      "num_legs": 1,
-      "total_ask": 0,
-      "observer_flagged": false
-    },
     {
       "ts": "2026-08-02T10:13:27.204381+00:00",
       "strategy": "s10_near_resolution",
@@ -18992,10 +18962,40 @@
       "num_legs": 1,
       "total_ask": 0,
       "observer_flagged": false
+    },
+    {
+      "ts": "2026-12-23T00:07:59.244113+00:00",
+      "strategy": "s10_near_resolution",
+      "market_id": "7985623",
+      "question": "Will the price of Bitcoin be above $40,000 on December 29?",
+      "action": "BUY_YES",
+      "score": 0.5117,
+      "edge": 0.0273,
+      "win_probability": 0.96,
+      "buy_price": 0.971,
+      "ev": -0.0131,
+      "kelly_frac": 0.0,
+      "ttl_sec": 579122,
+      "executed": false,
+      "reason_skipped": "daily_loss_limit",
+      "trade_id": "",
+      "budget_usdc": 1.0,
+      "shares": 1,
+      "actual_cost": 0.971,
+      "unused_cash": 0.029,
+      "category": "crypto",
+      "volume_24h": 9977.33,
+      "spread": 0.022,
+      "fee": 0.001732,
+      "minutes_left": 9652,
+      "days_left": 6.7,
+      "num_legs": 1,
+      "total_ask": 0,
+      "observer_flagged": false
     }
   ],
   "enriched_opps": {
-    "enriched_at": "2026-12-22T16:46:09.120198+00:00",
+    "enriched_at": "2026-12-22T21:57:59.481212+00:00",
     "opportunities": [],
     "message": "No recent strategy opportunities to enrich"
   }
