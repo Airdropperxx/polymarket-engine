@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T14:10:49.783777+00:00Z",
+  "timestamp": "2026-12-23T20:03:39.272359+00:00Z",
   "balance": -1.5611340000000056,
   "daily_pnl": 0.0,
   "open_positions": 0,
@@ -37,14 +37,14 @@
   "wins_24h": 0,
   "losses_24h": 0,
   "trades_executed": 142,
-  "trades_rejected": 5240,
+  "trades_rejected": 5241,
   "scan_log_executed": 172,
-  "total_opportunities": 5412,
+  "total_opportunities": 5413,
   "scan_by_strategy": {
     "s10_near_resolution": {
-      "total": 2612,
+      "total": 2613,
       "executed": 54,
-      "rejected": 2558
+      "rejected": 2559
     },
     "s1_negrisk_arb": {
       "total": 2800,
@@ -3993,36 +3993,6 @@
   ],
   "lessons_updated": "2026-03-25T09:53:04.241Z",
   "scan_log": [
-    {
-      "ts": "2026-08-02T10:13:27.204381+00:00",
-      "strategy": "s10_near_resolution",
-      "market_id": "3009489",
-      "question": "Will \"Petal\" - Ariana Grande first week album sales be 350k or more?",
-      "action": "BUY_NO",
-      "score": 0.445,
-      "edge": 0.0098,
-      "win_probability": 0.975,
-      "buy_price": 0.99,
-      "ev": -0.0154,
-      "kelly_frac": 0.0,
-      "ttl_sec": 481534,
-      "executed": false,
-      "reason_skipped": "daily_loss_limit",
-      "trade_id": "",
-      "budget_usdc": 1.0,
-      "shares": 1,
-      "actual_cost": 0.99,
-      "unused_cash": 0.01,
-      "category": "other",
-      "volume_24h": 3172.82,
-      "spread": 0.03,
-      "fee": 0.000218,
-      "minutes_left": 8025,
-      "days_left": 5.57,
-      "num_legs": 1,
-      "total_ask": 0,
-      "observer_flagged": false
-    },
     {
       "ts": "2026-08-02T11:40:40.131173+00:00",
       "strategy": "s10_near_resolution",
@@ -18992,10 +18962,40 @@
       "num_legs": 1,
       "total_ask": 0,
       "observer_flagged": false
+    },
+    {
+      "ts": "2026-12-23T20:03:39.146719+00:00",
+      "strategy": "s10_near_resolution",
+      "market_id": "7298986",
+      "question": "Will \"Werwulf\" score at least 70 on the Rotten Tomatoes Tomatometer?",
+      "action": "BUY_YES",
+      "score": 0.4757,
+      "edge": 0.1119,
+      "win_probability": 0.855,
+      "buy_price": 0.86,
+      "ev": -0.0384,
+      "kelly_frac": 0.0,
+      "ttl_sec": 413782,
+      "executed": false,
+      "reason_skipped": "daily_loss_limit",
+      "trade_id": "",
+      "budget_usdc": 1.0,
+      "shares": 1,
+      "actual_cost": 0.86,
+      "unused_cash": 0.14,
+      "category": "sports",
+      "volume_24h": 1044.7,
+      "spread": 0.01,
+      "fee": 0.02805,
+      "minutes_left": 6896,
+      "days_left": 4.79,
+      "num_legs": 1,
+      "total_ask": 0,
+      "observer_flagged": false
     }
   ],
   "enriched_opps": {
-    "enriched_at": "2026-12-23T09:59:38.735315+00:00",
+    "enriched_at": "2026-12-23T17:17:26.939407+00:00",
     "opportunities": [],
     "message": "No recent strategy opportunities to enrich"
   }
